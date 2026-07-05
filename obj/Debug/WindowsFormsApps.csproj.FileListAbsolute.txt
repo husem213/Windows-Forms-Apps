@@ -1,0 +1,14 @@
+C:\Users\Houssem\source\repos\WindowsFormsApps\bin\Debug\WindowsFormsApps.exe.config
+C:\Users\Houssem\source\repos\WindowsFormsApps\bin\Debug\WindowsFormsApps.exe
+C:\Users\Houssem\source\repos\WindowsFormsApps\bin\Debug\WindowsFormsApps.pdb
+C:\Users\Houssem\source\repos\WindowsFormsApps\obj\Debug\WindowsFormsApps.csproj.AssemblyReference.cache
+C:\Users\Houssem\source\repos\WindowsFormsApps\obj\Debug\WindowsFormsApps.frmMainForm.resources
+C:\Users\Houssem\source\repos\WindowsFormsApps\obj\Debug\WindowsFormsApps.frmTextBox.resources
+C:\Users\Houssem\source\repos\WindowsFormsApps\obj\Debug\WindowsFormsApps.Properties.Resources.resources
+C:\Users\Houssem\source\repos\WindowsFormsApps\obj\Debug\WindowsFormsApps.csproj.GenerateResource.cache
+C:\Users\Houssem\source\repos\WindowsFormsApps\obj\Debug\WindowsFormsApps.csproj.CoreCompileInputs.cache
+C:\Users\Houssem\source\repos\WindowsFormsApps\obj\Debug\WindowsFormsApps.exe
+C:\Users\Houssem\source\repos\WindowsFormsApps\obj\Debug\WindowsFormsApps.pdb
+C:\Users\Houssem\source\repos\WindowsFormsApps\obj\Debug\WindowsFormsApps.frmPictureBoxExercise.resources
+C:\Users\Houssem\source\repos\WindowsFormsApps\obj\Debug\WindowsFormsApps.frmMakedTextBox.resources
+C:\Users\Houssem\source\repos\WindowsFormsApps\obj\Debug\WindowsFormsApps.frmComboBox.resources
